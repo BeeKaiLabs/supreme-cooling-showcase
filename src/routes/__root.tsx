@@ -83,13 +83,21 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "Supreme Cooling | HVAC in Franklin Square, NY" },
-      { name: "description", content: "Supreme Cooling — 24/7 AC repair, installation and ductless mini-splits in Franklin Square and Nassau County, NY." },
+      {
+        name: "description",
+        content:
+          "Supreme Cooling — 24/7 AC repair, installation and ductless mini-splits in Franklin Square and Nassau County, NY.",
+      },
       { name: "author", content: "Supreme Cooling" },
       { property: "og:title", content: "Supreme Cooling | HVAC in Franklin Square, NY" },
-      { property: "og:description", content: "Supreme Cooling — 24/7 AC repair, installation and ductless mini-splits in Franklin Square and Nassau County, NY." },
+      {
+        property: "og:description",
+        content:
+          "Supreme Cooling — 24/7 AC repair, installation and ductless mini-splits in Franklin Square and Nassau County, NY.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-          ],
+    ],
     links: [
       {
         rel: "stylesheet",
@@ -118,6 +126,11 @@ function RootShell({ children }: { children: ReactNode }) {
       </head>
       <body>
         {children}
+        <script
+          src="https://hive-api.kazbek-abraliev.workers.dev/v1/widget.js"
+          data-tenant-id="01MA2NSS3B73C1D7YC9G17XX3Z"
+          async
+        ></script>
         <Scripts />
       </body>
     </html>
